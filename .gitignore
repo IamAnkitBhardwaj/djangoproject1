@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+myvenv/
+
+# Database
+db.sqlite3
+
+# Static files collected by Django
+staticfiles/
+
+
